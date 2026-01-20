@@ -1,16 +1,26 @@
-# serverless_video_app
+🚀 [2026独家] Flutter原生影视App：零成本零服务器方案
+—— 真正的“三无”神作：无服务器、无域名、无维护烦恼 ——
+💎 核心卖点
+🚫 不怕封域名：根本没有运营域名！ 所有的资源请求和配置下发都走 GitHub 和 Cloudflare 的官方域名。除非对方能把整个 GitHub 封掉，否则你的 App 永远能连上服务器。
 
-A new Flutter project.
+🛡️ 不怕举报机房：根本没有物理服务器！ 传统的影视站，举报人一封邮件发给机房，你的服务器就被关了。而你的代码跑在 Serverless 云端，没有实体机房可以被举报。
 
-## Getting Started
+🔄 动态避险：一旦某个资源站地址被封，你只需要在后台点点手指更换一条采集线，全球用户秒级同步，举报的速度永远赶不上你换线的速度。
 
-This project is a starting point for a Flutter application.
+🔥 零成本运营：不需要购买域名！不需要租赁服务器！ 核心逻辑托管于 GitHub，统计系统基于 Cloudflare Workers，每年为你节省数千元固定开支。
 
-A few resources to get you started if this is your first Flutter project:
+🛡️ 顶级防御系统：内置 SSL Pinning 全链路防抓包与动态签名校验。即便使用专业抓包工具也无法获取你的加密采集接口，彻底杜绝资源站地址泄露。
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+⚡ 智能容错切换：支持**多线路（线路1/2/3）**无感显示。系统具备“秒级隔离”功能，一旦检测到某条线路被机房拉黑或屏蔽，App 会瞬间自动隐藏该源并切至备用线路，用户完全无感知。
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🌍 云端实时控制：通过 GitHub 远程下发加密采集配置。你想增加、删除、更换播放线路？只需在 GitHub 改一下文件，全球 App 瞬间同步，无需重新打包，无需审核。
+
+📊 运营级统计后台：配套专属 Cloudflare Worker 监控面板。实时掌握活跃用户（独立IP）、买家授权状态、线路健康度，哪条线挂了看一眼后台就知道。
+
+🚀 原生丝滑体验：采用 Flutter 混合开发架构。针对影视数据量大的痛点，内置“数据自动清理”逻辑，物理剔除黑名单垃圾数据，告别卡顿，运行如飞。
+
+🔥 独家：真正“不死身”架构，无惧封锁与举报！
+
+反投诉机制：依托 GitHub/Cloudflare 全球分布式网络，无实体服务器 IP，无固定运营域名，投诉无门，举报无效。
+
+瞬时重生：即便某个采集源地址失效，云端一键切源，3 秒内全网复活，无需更新 App。
